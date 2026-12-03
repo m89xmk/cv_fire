@@ -109,3 +109,11 @@ pip install -r requirements.txt
 | `find_failures.py` | 실패 사례 추출 및 시각화 |
 | `weights/best.pt` | 학습된 가중치 (5.4MB) |
 | `report_files/` | 학습 곡선, 혼동 행렬, 성공·실패 사례 이미지, results.csv |
+
+## 데이터셋 출처 및 라이선스
+
+- **데이터셋**: [D-Fire](https://github.com/gaiasd/DFireDataset) (CC0 1.0). 데이터셋 이미지는 이 저장소에 포함하지 않았고, `report_files/`의 예시 이미지 몇 장만 결과 설명용으로 포함했습니다.
+- `PublicDataset` 접두어가 붙은 이미지는 원 제공처(HPWREN/FIgLib, FESB Wildfire Observers and Smoke Recognition, FireNet)의 조건을 따릅니다. FESB의 요청에 따라 Center for Wildfire Research에 출처를 밝힙니다.
+- 데이터셋 인용:
+  > P. V. A. B. de Venâncio, A. C. Lisboa, A. V. Barbosa, "An automatic fire detection system based on deep convolutional neural networks for low-power, resource-constrained devices," *Neural Computing and Applications*, 2022. [link](https://link.springer.com/article/10.1007/s00521-022-07467-z)
+- **모델·학습 코드**: [Ultralytics](https://github.com/ultralytics/ultralytics) YOLO26 (AGPL-3.0). `weights/best.pt`는 Ultralytics 사전학습 가중치에서 파인튜닝한 것이므로 AGPL-3.0 조건을 따릅니다.
