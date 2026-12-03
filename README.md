@@ -1,6 +1,6 @@
 # D-Fire 화재·연기 검출 (YOLO26n)
 
-[D-Fire 데이터셋](https://github.com/gaiasd/DFireDataset)으로 YOLO26n을 전이학습해 화재(fire)와 연기(smoke)를 검출하고,
+[D-Fire 데이터셋](https://www.kaggle.com/datasets/shubhamkarande13/d-fire)으로 YOLO26n을 전이학습해 화재(fire)와 연기(smoke)를 검출하고,
 **mAP만으로는 보이지 않는 오류 원인**(작은 불, 오경보, 라벨 노이즈)을 분석했습니다.
 
 ## 결과 요약
@@ -94,7 +94,7 @@ pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
 pip install -r requirements.txt
 ```
 
-1. [D-Fire 데이터셋](https://github.com/gaiasd/DFireDataset)을 받아 `archive.zip`으로 프로젝트 폴더에 둡니다 (`train/`, `test/` 구조).
+1. [D-Fire 데이터셋](https://www.kaggle.com/datasets/shubhamkarande13/d-fire)을 받아 `archive.zip`으로 프로젝트 폴더에 둡니다 (`train/`, `test/` 구조).
 2. `python cv_task_local.py`: 압축 해제 → train/val 분할 → 학습 → test 평가 → 오류 분석
    - 학습된 가중치로 평가만 하려면 `TRAIN = False`로 두고 `weights/best.pt`를 `runs/fire_y26n_e50/weights/`에 복사합니다.
 3. `python find_failures.py`: 실패 사례 후보를 정답/예측 박스와 함께 `failure_candidates/`에 저장
@@ -112,7 +112,7 @@ pip install -r requirements.txt
 
 ## 데이터셋 출처 및 라이선스
 
-- **데이터셋**:[D-Fire](kaggle.com/datasets/shubhamkarande13/d-fire). 데이터셋 이미지는 이 저장소에 포함하지 않았고, `report_files/`의 예시 이미지 몇 장만 결과 설명용으로 포함했습니다.
+- **데이터셋**:[D-Fire](https://www.kaggle.com/datasets/shubhamkarande13/d-fire). 데이터셋 이미지는 이 저장소에 포함하지 않았고, `report_files/`의 예시 이미지 몇 장만 결과 설명용으로 포함했습니다.
 - `PublicDataset` 접두어가 붙은 이미지는 원 제공처(HPWREN/FIgLib, FESB Wildfire Observers and Smoke Recognition, FireNet)의 조건을 따릅니다. FESB의 요청에 따라 Center for Wildfire Research에 출처를 밝힙니다.
 - 데이터셋 인용:
   > P. V. A. B. de Venâncio, A. C. Lisboa, A. V. Barbosa, "An automatic fire detection system based on deep convolutional neural networks for low-power, resource-constrained devices," *Neural Computing and Applications*, 2022. [link](https://link.springer.com/article/10.1007/s00521-022-07467-z)
