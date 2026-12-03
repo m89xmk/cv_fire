@@ -1,0 +1,19 @@
+# 환경
+.venv/
+__pycache__/
+
+# 데이터 (수십 GB, 원본은 D-Fire 저장소에서 받기)
+archive.zip
+dfire/
+data.yaml
+
+# 학습 산출물 (best.pt는 weights/에 따로 보관)
+runs/
+yolo26n.pt
+*.pt
+!weights/best.pt
+
+# 로그·임시 결과
+train_log.txt
+failure_candidates/
+label_vis_*.jpg

@@ -1,0 +1,11 @@
+50 epochs completed in 1.741 hours.
+Optimizer stripped from C:\Users\user\Desktop\cv_fire\runs\fire_y26n_e50\weights\last.pt, 5.4MB
+Optimizer stripped from C:\Users\user\Desktop\cv_fire\runs\fire_y26n_e50\weights\best.pt, 5.4MB
+Validating C:\Users\user\Desktop\cv_fire\runs\fire_y26n_e50\weights\best.pt...
+Ultralytics 8.4.226  Python-3.13.17 torch-2.11.0+cu128 CUDA:0 (NVIDIA GeForce RTX 3060 Ti, 8192MiB)
+YOLO26n summary (fused): 121 layers, 2,389,978 parameters, 0 gradients, 5.4 GFLOPs
+                   all       1722       2191      0.798      0.712      0.784      0.466
+                 smoke        851        953      0.832       0.78      0.841      0.542
+                  fire        498       1238      0.764      0.645      0.728      0.389
+Speed: 0.1ms preprocess, 0.9ms inference, 0.0ms loss, 0.8ms postprocess per image
+Results saved to C:\Users\user\Desktop\cv_fire\runs\fire_y26n_e50

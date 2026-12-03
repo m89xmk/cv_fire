@@ -1,0 +1,4 @@
+ultralytics==8.4.226
+opencv-python
+numpy
+# torch / torchvision은 CUDA 버전에 맞게 별도 설치 (README 참고)
